@@ -1,5 +1,14 @@
 # Observabilité Beez360 — stack Azure-native
 
+> **Remplacé par Grafana Cloud (2026-12).** L'observabilité des plateformes
+> `platforms/` est désormais gérée par le module
+> `beez360-infra-terraform-module//observability`, avec une unit par tier
+> dans `beez360-infra-terragrunt-envs`. Le guide complet est
+> `docs/OBSERVABILITE.md` du dépôt envs.
+> Ce module n'est plus à déployer, et ses dashboards y ont été repris
+> (`observability/dashboards/generate.py`). Ce dossier reste pour
+> l'historique et sera supprimé avec le legacy.
+
 Azure Managed Grafana en lecture sur Azure Monitor (métriques, Log Analytics,
 Application Insights) des subscriptions Beez360, avec :
 - routage central des alertes (action group) ;
